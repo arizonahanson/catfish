@@ -15,17 +15,16 @@ vim.pack.add {
 require('minuet').setup {
 	provider = 'openai_fim_compatible',
 	n_completions = 1,
-	context_window = 1024,
-	context_ratio = 0.66,
+	context_window = 512,
 	provider_options = {
 		openai_fim_compatible = {
 			api_key = 'TERM',
 			name = 'local',
 			end_point = 'http://10.0.1.1:1234/v1/completions',
-			model = 'qwen2.5-coder-3b',
+			model = 'qwen2.5-coder-7b',
 			stream = true,
 			optional = {
-				max_tokens = 256,
+				max_tokens = 64,
 				top_p = 0.9,
 				stop = { '\n\n' },
 			},
